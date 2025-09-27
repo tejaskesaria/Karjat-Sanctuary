@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karjat Sanctuary</title>
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"> -->
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/slider.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.4.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.3.3/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="navbar-logo">
+                <a href="/">
+                    <img src="images/new-logo.png" alt="Karjat Sanctuary Logo">
+                </a>
+            </div>
+            <div class="navbar-links">
+                <a href="#why-karjat">Why Karjat Sanctuary</a>
+                <a href="#amenities">Amenities</a>
+                <a href="#green-city">Greencity India</a>
+            </div>
+            <div class="navbar-contact">
+                <button onclick="window.location='#contact'">Contact us</button>
+            </div>
+            <button class="navbar-toggle" aria-label="Open Menu" id="navbar-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#why-karjat" onclick="closeMenu()">Why Karjat Sanctuary</a>
+            <a href="#amenities" onclick="closeMenu()">Amenities</a>
+            <a href="#green-city" onclick="closeMenu()">Greencity India</a>
+            <div class="mobile-contact">
+                <button onclick="window.location='#contact'; closeMenu()">Contact us</button>
+            </div>
+        </div>
+    </header>
+    <main>
+      <!-- Hero Section -->
+<section class="hero-section">
+  <!-- <div class="overlay"></div> -->
+   <video autoplay loop muted id="vid" style="object-fit: cover; width: 100%; height: 100%; position: absolute; top: 0; left: 0;" poster="images/poster.png">
+<source src="images/video-2.mp4" type="video/mp4">
+</video>
+  <div class="content">
+     
+    <h1>What is <span>Karjat Sanctuary</span></h1>
+    <p class="description">A forest-side plotted community where nature and calm come home.</p>
+  
+  </div>
+</section>
+
+<!-- Karjat Description Section -->
+<section class="karjat-section">
+  <div class="karjat-content description container text-center">
+    <p>
+      <strong>Karjat</strong>, with its misty mornings, sparkling rivers, and clear skies, is a destination that invites you to escape the hustle and bustle of the city. It’s a place where time slows down, and every day feels like a peaceful retreat.
+    </p>
+    <p>
+      And within this natural haven, <strong>Karjat Sanctuary</strong> awaits, a thoughtfully designed gated community of farmhouse plots, where you can truly live with nature. It blends seamlessly into its surroundings, offering you the rare opportunity to not just visit nature, but to make it your home.
+    </p>
+    <p>
+      Here, the land welcomes you, and every corner whispers of peace, making it the perfect sanctuary for those seeking a life of quiet elegance and connection with the earth.
+    </p>
+  </div>
+</section>
+
+
+         <section id="sanctuary-within">
+           <section class="real-estate-impact">
+  <div class="impact-wrapper container mx-auto">
+    <div class="impact-header">
+      <h1 class="headline text-center">A Sanctuary Within</h1>
+      <!-- <a href="#" class="learn-more">Learn More</a> -->
+    </div>
+
+    <div class="impact-grid">
+      <div class="impact-left">
+        <div class="impact-step">
+          <span class="step-number">01</span>
+          <div class="step-text">
+            <h4>Pause and Breathe</h4>
+            <p>Karjat Sanctuary offers more than a change of view; it offers a change of pace. Here, life doesn’t rush past; it flows gently, giving you time to breathe, reflect, and truly be.</p>
+          </div>
+        </div>
+        <div class="impact-step">
+          <span class="step-number">02</span>
+          <div class="step-text">
+            <h4>Surrounded by Stillness</h4>
+            <p>With the Sahyadris as your backdrop, you're wrapped in a landscape that heals and inspires. Whether it’s a morning walk through forest trails or evenings spent watching the light change on the hills, this is stillness you can live in.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="impact-image">
+        <div class="reveal"><img src="../images/sanctuary-image.jpg" alt="Modern Homes" /></div>
+      </div>
+
+      <div class="impact-right">
+        <div class="impact-step">
+          <span class="step-number">03</span>
+          <div class="step-text">
+            <h4>Live at Nature’s Pace</h4>
+            <p>Time works differently here. Days stretch a little longer, and moments feel more meaningful. Here, nature becomes your clock—sunrises mark beginnings, sunsets bring calm, and everything in between invites you to slow down and savour the now.</p>
+          </div>
+        </div>
+        <div class="impact-step">
+          <span class="step-number">04</span>
+          <div class="step-text">
+            <h4>A True Place of Belonging</h4>
+            <p>Karjat Sanctuary is crafted for those who long for a deeper connection with the earth, with people, and with their own sense of peace. It’s a place to build more than a home, it’s where you grow into a life that feels truly your own.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+        </section>
+        <section id="gated-community">
+            <div class="container mx-auto">
+                <div class="two-columns">
+                    <div class="left-column">
+                      <h1 class="headline">A Gated Community That Lives Openly with Nature</h1>
+                        <p class="description">
+                           At Karjat Sanctuary, nature isn’t something you escape to, it's where your home finds its roots. Set alongside untouched forest land, this gated community is designed to offer comfort without cutting you off from the outdoors. The layout follows the natural slope of the land, making space for trees, trails, and quiet corners to just be. You get the peace of mind of a secure, gated layout without the hard edges. Every element, from the plot planning to the built form, is thought through to keep things open, breathable, and connected.
+                        </p>
+                        <ul class="description">
+                          <li>Plots designed to blend with the natural terrain</li>
+                          <li>Open spaces with the safety of a gated layout</li>
+                          <li>Architecture that welcomes light, air, and green</li>
+                        </ul>
+                    </div>
+                    <div class="right-column">
+                        <div class="reveal"><img src="images/gated-image.jpg" alt="gated-community-image" style="width:100%; height:auto;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="life-at-karjat">
+            <div class="container mx-auto">
+                <h1 class="headline text-center" style="text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);">Life at Karjat Sanctuary</h1>
+                <p class="description text-center" style="text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);">
+                    Wake up to birdsong, misty hills, and the quiet of forest mornings. At Karjat Sanctuary, nature sets the rhythm slow, steady, and peaceful. Your day moves with the breeze, sunlight filters through trees, and evenings end in silence and stars. It’s not just scenic, it’s a way of life that brings you closer to calm, one breath at a time.
+                </p>
+                
+        </section>
+         <div class="gallery-container">
+                    <div class="slides-wrapper">
+                        <div class="slides-container" id="slidesContainer">
+                            <div class="slide1">
+                                <div class="image-card">
+                                    <img src="images/life-slider-images/image-1.jpg" alt="Modern House 1">
+                                </div>
+                                <div class="image-card">
+                                    <img src="images/life-slider-images/image-2.jpg" alt="Modern House 1">
+                                </div>
+                                <div class="image-card">
+                                    <img src="images/life-slider-images/image-3.jpg" alt="Modern House 1">
+                                </div>
+                                  <div class="image-card">
+                                    <img src="images/life-slider-images/image-4.jpg" alt="Modern House 1">  
+                                </div>
+                                  <div class="image-card"><img src="images/life-slider-images/image-5.jpg" alt="Modern House 1"></div>
+                                  <div class="image-card"><img src="images/life-slider-images/image-6.jpg" alt="Modern House 1"></div>
+                                  <div class="image-card"><img src="images/life-slider-images/image-7.jpg" alt="Modern House 1"></div>
+                                  <div class="image-card"><img src="images/life-slider-images/image-8.jpg" alt="Modern House 1"></div>
+                                  <div class="image-card"><img src="images/life-slider-images/image-9.jpg" alt="Modern House 1"></div>
+                                  <div class="image-card"><img src="images/life-slider-images/image-10.jpg" alt="Modern House 1"></div>
+                    </div>
+
+                    
+                </div><button class="nav-btn prev-btn" id="prevBtn">‹</button>
+                    <button class="nav-btn next-btn" id="nextBtn">›</button>
+                    </div>
+                 </div>
+        <section id="why-karjat">
+            <div class="container why-karjat">
+                <h1 class="headline text-center">The Kind of Life You’ve Been Missing</h1>
+                <p class="description text-center">
+                   Karjat Sanctuary isn’t just about owning a piece of land, it’s about stepping into a way of life shaped by stillness, simplicity, and the quiet rhythm of nature. Set deep in the Sahyadris, this is where you find space to breathe, live slow, and grow into something more grounded.
+                </p>
+                              <div id="carousel-wrapper">
+                  <button class="arrow left">&#10094;</button>
+                  <div id="slider">
+                    <div class="slide"><img src="images//slides/slide-1.jpg" alt="slider image"></div>
+                    <div class="slide"><img src="images//slides/slide-2.jpg" alt="slider image"></div>
+                    <div class="slide"><img src="images//slides/slide-3.jpg" alt="slider image"></div>
+                    <div class="slide"><img src="images//slides/slide-4.jpg" alt="slider image"></div>
+                    <div class="slide"><img src="images//slides/slide-5.jpg" alt="slider image"></div>
+                    <div class="slide"><img src="images//slides/slide-6.jpg" alt="slider image"></div>
+                    <div class="slide"><img src="images//slides/slide-7.jpg" alt="slider image"></div>
+                  </div>
+                  <button class="arrow right">&#10095;</button>
+                </div>
+
+            </div>
+        </section>
+        <section id="amenities">
+            <div class="container">
+                <h1 class="headline text-center"> Earth-Loving Amenities</h1>
+                <p class="description text-center">At Karjat Sanctuary, every amenity is created to enhance your connection with nature while offering comfort and ease. From thoughtfully planned internal roads that flow with the land’s natural curves to peaceful walking paths shaded by tall trees, life here moves at nature’s pace.
+                <br><br>Enjoy spaces curated for quiet reflection and joyful gatherings, whether it’s under an open sky or beside a gentle stream. With essentials seamlessly woven into the landscape, you’ll find everything you need, without disturbing the calm that surrounds you.</p>
+                <div class="get__inspired">
+                    <div class="get__inspired-header">
+                      <div class="home__scroll__header__container">
+                        <div class="scroll__header">
+                          <!-- <div class="scroll__title">
+                                <h1 class="title">Collections</h1>
+                              </div> -->
+                          <div class="scroll__button">
+                            <span class="button__one">
+                              <svg
+                                width="42"
+                                height="18"
+                                viewBox="0 0 42 18"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                                class="left__arrow not__active"
+                              >
+                                <path
+                                  d="M41 9L1 9"
+                                  stroke="#888888"
+                                  stroke-width="2"
+                                  stroke-linecap="square"
+                                  stroke-linejoin="round"
+                                ></path>
+                                <path
+                                  d="M41 8L42 8L42 10L41 10L41 8ZM41 10C38.2872 10 36.3069 11.3084 34.9757 12.9946C33.6178 14.7146 33 16.7507 33 18L31 18C31 16.2493 31.8032 13.7854 33.4059 11.7554C35.0352 9.69163 37.5549 8 41 8L41 10Z"
+                                  fill="#888888"
+                                ></path>
+                                <path
+                                  d="M41 10L42 10L42 8L41 8L41 10ZM41 8C38.2872 8 36.3069 6.69163 34.9757 5.00536C33.6178 3.2854 33 1.24927 33 -1.74846e-07L31 1.74846e-07C31 1.75073 31.8032 4.2146 33.4059 6.24465C35.0352 8.30837 37.5549 10 41 10L41 8Z"
+                                  fill="#888888"
+                                ></path>
+                              </svg>
+                            </span>
+                            <span class="button__two">
+                              <svg
+                                width="42"
+                                height="18"
+                                viewBox="0 0 42 18"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                                class="right__arrow active"
+                              >
+                                <path
+                                  d="M41 9L1 9"
+                                  stroke="#888888"
+                                  stroke-width="2"
+                                  stroke-linecap="square"
+                                  stroke-linejoin="round"
+                                ></path>
+                                <path
+                                  d="M41 8L42 8L42 10L41 10L41 8ZM41 10C38.2872 10 36.3069 11.3084 34.9757 12.9946C33.6178 14.7146 33 16.7507 33 18L31 18C31 16.2493 31.8032 13.7854 33.4059 11.7554C35.0352 9.69163 37.5549 8 41 8L41 10Z"
+                                  fill="#888888"
+                                ></path>
+                                <path
+                                  d="M41 10L42 10L42 8L41 8L41 10ZM41 8C38.2872 8 36.3069 6.69163 34.9757 5.00536C33.6178 3.2854 33 1.24927 33 -1.74846e-07L31 1.74846e-07C31 1.75073 31.8032 4.2146 33.4059 6.24465C35.0352 8.30837 37.5549 10 41 10L41 8Z"
+                                  fill="#888888"
+                                ></path>
+                              </svg>
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="get__inspired-container">
+                      <div class="card">
+                        <img
+                          src="images/amenities/amenities-1.jpg"
+                          alt="slider amenities"
+                          loading="lazy"
+                        />
+                        <div class="title-container">
+                          <span>Secure & Ready</span>
+                          <p class="subtitle">
+                            Gated community with security, internal roads, and power backup.
+                          </p>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <img
+                          src="images/amenities/amenities-2.jpg"
+                          alt="slider amenities"
+                          loading="lazy"
+                        />
+                        <div class="title-container">
+                          <span>The Café Corner</span>
+                          <p class="subtitle">
+                            A cozy café for fresh coffee, bakes, and easy bites.
+                          </p>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <img
+                          src="images/amenities/amenities-3.jpg"
+                          alt="slider amenities"
+                          loading="lazy"
+                        />
+                        <div class="title-container">
+                          <span>The Clubhouse</span>
+                          <p class="subtitle">
+                            A space to move, relax, or catch up with neighbors.
+                          </p>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <img
+                          src="images/amenities/amenities-4.jpg"
+                          alt="slider amenities"
+                          loading="lazy"
+                        />
+                        <div class="title-container">
+                          <span>Build-Ready Plots</span>
+                          <p class="subtitle">Fully developed plots, ready for your home.</p>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <img
+                          src="images/amenities/amenities-5.jpg"
+                          alt="slider amenities"
+                          loading="lazy"
+                        />
+                        <div class="title-container">
+                          <span>Greens You Can Walk Through</span>
+                          <p class="subtitle">Landscaped gardens and quiet corners to unwind</p>
+                        </div>
+                      </div>
+                      <div class="card">
+                        <img
+                          src="images/amenities/amenities-6.jpg"
+                          alt="slider amenities"
+                          loading="lazy"
+                        />
+                        <div class="title-container">
+                          <span>Your Own Patch to Grow</span>
+                          <p class="subtitle">
+                            Farm-to-table gardens for herbs, veggies, and more.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+
+        </section>
+        <section id="green-city">
+            <div class="container m3 greencity-container text-center">
+              <svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" x="0" y="0" viewBox="0 0 682.667 682.667" style="enable-background:new 0 0 512 512" xml:space="preserve" class=""><g><defs><clipPath id="a" clipPathUnits="userSpaceOnUse"><path d="M0 512h512V0H0Z" fill="#000000" opacity="1" data-original="#000000"></path></clipPath><clipPath id="b" clipPathUnits="userSpaceOnUse"><path d="M0 512h512V0H0Z" fill="#000000" opacity="1" data-original="#000000"></path></clipPath><clipPath id="c" clipPathUnits="userSpaceOnUse"><path d="M0 512h512V0H0Z" fill="#000000" opacity="1" data-original="#000000"></path></clipPath></defs><g clip-path="url(#a)" transform="matrix(1.33333 0 0 -1.33333 0 682.667)"><path d="M0 0h482" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" transform="translate(15 15)" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path><path d="M0 0v350h-120V115" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" transform="translate(216 15)" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path><path d="m0 0-120 60v-300H0Z" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" transform="translate(416 255)" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path><path d="M156 130H36V15h120z" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path></g><path d="M0 0v142h-160V70" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" transform="matrix(1.33333 0 0 -1.33333 448 289.333)" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path><g clip-path="url(#b)" transform="matrix(1.33333 0 0 -1.33333 0 682.667)"><path d="M0 0h-60v190l60-30Z" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" transform="translate(476 15)" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path></g><path d="M0 0v-30" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" transform="matrix(1.33333 0 0 -1.33333 474.667 409.333)" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path><path d="M0 0v-30" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" transform="matrix(1.33333 0 0 -1.33333 208 276)" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path><path d="M0 0v-30" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" transform="matrix(1.33333 0 0 -1.33333 208 396)" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path><path d="M0 0v-30" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" transform="matrix(1.33333 0 0 -1.33333 474.667 529.333)" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path><g clip-path="url(#c)" transform="matrix(1.33333 0 0 -1.33333 0 682.667)"><path d="M0 0v-40" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" transform="translate(96 65)" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path><path d="M316 437H196v60h120z" style="stroke-width:30;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1" fill="none" stroke="#000000" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-dasharray="none" stroke-opacity="" data-original="#000000" class=""></path></g></g></svg>
+                <h1 class="headline">Greencity India</h1>
+                <h2 class="sub">Where Every Space Tells the Land's Story.</h2>
+                <p class="description">
+                    At GreenCity India, we don’t just build weekend homes, we curate lifestyles rooted in nature, peace, and quiet connection. Every project is a thoughtful blend of comfort and natural charm, crafted as a gentle escape from the rush of city life.
+Driven by a deep love for meaningful living, GreenCity creates spaces where families gather, stories are shared, and time flows slower. These are not just plots, but soulful sanctuaries where weekend getaways turn into lasting rituals. With open skies, fresh air, and moments that matter, GreenCity doesn’t just offer land, it offers a life you’ll keep coming back to.
+                </p>
+               
+                
+            </div>
+        </section>
+                  <!-- Contact Section Start -->
+        <section id="contact" class="contact-section">
+          <div class="contact-container container">
+            <div class="two-columns">
+              <div class="left-column">
+                <h1 class="headline"> Connect with us to embark on your forest living journey</h1>
+              </div>
+              <div class="right-column"></div>
+            </div>
+            <div class="two-col">
+              <div class="col">
+              <div class="contact-info">
+                <div class="info-row">
+                <div class="info-block">
+                <span class="icon"><i class="fa fa-phone"></i></span>
+                <div>
+                <div class="info-main"><a href="tel:+919219891011">+91 9219891011</a></div>
+                <div class="info-sub">Start a Conversation</div>
+                </div>
+                </div>
+                <div class="info-block">
+                <span class="icon"><i class="fa fa-map-pin"></i></span>
+                <div>
+                <div class="info-main"> Village Borgaon, Taluka Karjat, Raigad, Maharashtra</div>
+                <div class="info-sub">Site address</div>
+                </div>
+                </div>
+                </div>
+                <div class="social-row">
+                <a href="https://www.youtube.com/@GreencityIndia23" class="social-icon" aria-label="LinkedIn"><i class="fa fa-youtube"></i></a>
+                <a href="https://www.instagram.com/greencity_india/" class="social-icon" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                <a href="https://www.facebook.com/people/Greencity-India/100063770726001/?mibextid=LQQJ4d" class="social-icon" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+                </div>
+              </div>
+              </div>
+              <div class="col">
+                <form class="contact-form" id="contactForm" autocomplete="off">
+                    <input type="text" id="name" name="name" placeholder="Full name" required aria-label="Full name">
+                    <input type="email" id="email" name="email" placeholder="Email" required aria-label="Email">
+                    <input type="tel" id="phone" name="phone" placeholder="Phone number" required maxlength="10" aria-label="Phone number">
+                    <input type="text" id="company" name="company" placeholder="Company name" aria-label="Company name">
+                    <textarea id="message" name="message" placeholder="Write your message here" rows="2" required aria-label="Message"></textarea>
+                    <div class="submit-row">
+                      <button type="submit" class="submit-btn">
+                        Submit message
+                      </button>
+                      <span class="arrow-btn"><i class="fa fa-long-arrow-right"></i></span>
+                    </div>
+                  </form>
+                  <div class="loading" id="loading">
+                      <div class="loading-spinner"></div>
+                      <p>Submitting your form...</p>
+                  </div>
+                  <div class="error-message" id="errorMessage">
+                      Sorry, there was an error submitting your form. Please try again.
+                  </div>
+                   <div class="grid three">
+                      <img src="images/green-city-logo.png" alt="GreenCity logo" />
+                      <img src="images/logo-1.png" alt="Logo 1" />
+                      <img src="images/logo-2.png" alt="Logo 2" />
+                 </div>
+              </div>
+            </div>
+            
+       
+          </div>
+        </section>
+        <!-- Contact Section End -->
+        
+        <!-- FontAwesome CDN for social icons (place in <head> if not already present) -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+        
+        
+        <script>
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+          event.preventDefault(); 
+
+          let formData = new FormData(this); // Get form data
+
+          fetch("sendmail.php", {
+              method: "POST",
+              body: formData
+          })
+          .then(response => response.text()) // Convert response to text
+          .then(data => {
+              document.getElementById("contactForm").reset(); // Reset form fields
+              document.location.href = 'thankyou.html';
+          })
+          .catch(error => {
+              document.getElementById("responseMessage").innerHTML = "<p style='color:red;'>Something went wrong. Please try again.</p>";
+          });
+        });
+        </script>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const toggle = document.getElementById('navbar-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        toggle.addEventListener('click', function() {
+            mobileMenu.classList.toggle('open');
+            toggle.classList.toggle('open');
+        });
+        function closeMenu() {
+            mobileMenu.classList.remove('open');
+            toggle.classList.remove('open');
+        }
+        // Optional: Close menu on resize if desktop
+        window.addEventListener('resize', function() {
+            if(window.innerWidth > 900) {
+                mobileMenu.classList.remove('open');
+                toggle.classList.remove('open');
+            }
+        });
+    const swiper = new Swiper(".swiper", {
+      loop: true,
+      spaceBetween: 30,
+      centeredSlides: false,
+      // autoplay: {
+      //   delay: 2500,
+      //   disableOnInteraction: true,
+      // },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+      slidesPerView: 3,
+      // slidesPerGroup: 1, // scroll 1 at a time
+      breakpoints: {
+        768: {
+          slidesPerView: 2,
+        },
+      },
+      on: {
+        init: () => {
+          // Fade in all initially visible images
+          document.querySelectorAll('.swiper-slide-visible img').forEach(img => {
+            img.classList.add('fade-in');
+          });
+        },
+        slideChangeTransitionEnd: () => {
+          // Fade in all newly visible images
+          document.querySelectorAll('.swiper-slide-visible img').forEach(img => {
+            img.classList.add('fade-in');
+          });
+        }
+      }
+});
+
+  gsap.registerPlugin(ScrollTrigger);
+
+let revealContainers = document.querySelectorAll(".reveal");
+
+revealContainers.forEach((container) => {
+  let image = container.querySelector("img");
+  let tl = gsap.timeline({
+    scrollTrigger: {
+      trigger: container,
+      toggleActions: "restart none none reset"
+    }
+  });
+
+  tl.set(container, { autoAlpha: 1 });
+  tl.from(container, 1.5, {
+    xPercent: -100,
+    ease: Power2.out
+  });
+  tl.from(image, 1.5, {
+    xPercent: 100,
+    scale: 1.3,
+    delay: -1.5,
+    ease: Power2.out
+  });
+});
+
+(function () {
+  const slider = document.getElementById('slider');
+  const slides = [...slider.querySelectorAll('.slide')];
+  let current = 0;
+  let autoplayInterval;
+
+  function updateSlides() {
+    slides.forEach((slide, i) => {
+      slide.classList.remove('active', 'prev', 'next');
+      if (i === current) slide.classList.add('active');
+      else if (i === (current - 1 + slides.length) % slides.length) slide.classList.add('prev');
+      else if (i === (current + 1) % slides.length) slide.classList.add('next');
+    });
+  }
+
+  function nextSlide() {
+    current = (current + 1) % slides.length;
+    updateSlides();
+  }
+
+  function prevSlide() {
+    current = (current - 1 + slides.length) % slides.length;
+    updateSlides();
+  }
+
+  document.querySelector('.arrow.right').addEventListener('click', () => {
+    nextSlide();
+    resetAutoplay();
+  });
+
+  document.querySelector('.arrow.left').addEventListener('click', () => {
+    prevSlide();
+    resetAutoplay();
+  });
+
+  // Swipe Support
+  let startX = null;
+  slider.addEventListener('touchstart', e => {
+    startX = e.touches[0].clientX;
+  });
+
+  slider.addEventListener('touchend', e => {
+    if (startX === null) return;
+    const endX = e.changedTouches[0].clientX;
+    const diff = endX - startX;
+    if (Math.abs(diff) > 40) {
+      if (diff < 0) nextSlide();
+      else prevSlide();
+      resetAutoplay();
+    }
+    startX = null;
+  });
+
+  function startAutoplay() {
+    autoplayInterval = setInterval(nextSlide, 5000);
+  }
+
+  function resetAutoplay() {
+    clearInterval(autoplayInterval);
+    startAutoplay();
+  }
+
+  updateSlides();
+  startAutoplay();
+})();
+document.addEventListener('DOMContentLoaded', function() {
+  const prevBtn = document.querySelector('.button__one');
+  const nextBtn = document.querySelector('.button__two');
+  const cardContainer = document.querySelector('.get__inspired-container');
+  const cards = document.querySelectorAll('.get__inspired-container .card');
+   
+  
+  // How many pixels to scroll (equal to one card's width + gap)
+  const cardWidth = cards[0].offsetWidth;
+  const gap = 20; // Matches your CSS gap: 20px
+  const scrollAmount = cardWidth + gap;
+
+  // Previous button (left arrow)
+  prevBtn.addEventListener('click', function() {
+    cardContainer.scrollBy({
+      left: -scrollAmount,
+      behavior: 'smooth'
+    });
+    updateButtonStates();
+  });
+
+  // Next button (right arrow)
+  nextBtn.addEventListener('click', function() {
+    cardContainer.scrollBy({
+      left: scrollAmount,
+      behavior: 'smooth'
+    });
+    updateButtonStates();
+  });
+
+  // Update button states based on scroll position
+  function updateButtonStates() {
+    const maxScroll = cardContainer.scrollWidth - cardContainer.clientWidth;
+    const currentScroll = cardContainer.scrollLeft;
+    
+    // Previous button
+    if (currentScroll <= 10) { // Small buffer
+      prevBtn.classList.add('disabled');
+    } else {
+      prevBtn.classList.remove('disabled');
+    }
+    
+    // Next button
+    if (currentScroll >= maxScroll - 10) { // Small buffer
+      nextBtn.classList.add('disabled');
+    } else {
+      nextBtn.classList.remove('disabled');
+    }
+  }
+
+  // Initialize button states
+  updateButtonStates();
+  
+  // Update on scroll (for manual scrolling)
+  cardContainer.addEventListener('scroll', updateButtonStates);
+  
+});
+document.addEventListener('DOMContentLoaded', function() {
+            const slidesContainer = document.getElementById('slidesContainer');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            // const dotsContainer = document.getElementById('dotsContainer');
+            const cards = document.querySelectorAll('.image-card');
+            const totalCards = cards.length;
+            
+            let currentPosition = 0;
+            let cardWidth = cards[0].offsetWidth;
+            let visibleCards = 4; // Default number of visible cards
+            let currentIndex = 0;
+            let isAnimating = false;
+
+            // Calculate how many cards are visible based on screen width
+            function calculateVisibleCards() {
+                const screenWidth = window.innerWidth;
+                if (screenWidth < 480) return 2;
+                if (screenWidth < 768) return 3;
+                if (screenWidth < 1200) return 4;
+                return 6; // Default for larger screens
+            }
+
+            // Create dots for navigation
+            // function createDots() {
+            //     dotsContainer.innerHTML = '';
+            //     for (let i = 0; i < totalCards; i++) {
+            //         const dot = document.createElement('div');
+            //         dot.classList.add('dot');
+            //         if (i === 0) dot.classList.add('active');
+            //         dot.dataset.index = i;
+            //         dot.addEventListener('click', () => goToSlide(i));
+            //         dotsContainer.appendChild(dot);
+            //     }
+            // }
+
+            // Update active dot
+            function updateActiveDot() {
+                const dots = document.querySelectorAll('.dot');
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                // Calculate active index based on current position
+                let activeIndex = Math.abs(Math.round(currentPosition / (cardWidth - 30)));
+                activeIndex = activeIndex % totalCards;
+                
+                if (dots[activeIndex]) {
+                    dots[activeIndex].classList.add('active');
+                }
+            }
+
+            // Update slider position
+            function updateSliderPosition() {
+                slidesContainer.style.transform = `translateX(${currentPosition}px)`;
+                updateActiveDot();
+            }
+
+            // Go to specific slide
+            function goToSlide(index) {
+                if (isAnimating) return;
+                
+                isAnimating = true;
+                currentIndex = index;
+                const step = cardWidth - 30;
+                currentPosition = -index * step;
+                updateSliderPosition();
+                
+                setTimeout(() => {
+                    isAnimating = false;
+                }, 800); // Match transition duration
+            }
+
+            // Handle next button click
+            function nextSlide() {
+                if (isAnimating) return;
+                
+                isAnimating = true;
+                visibleCards = calculateVisibleCards();
+                const step = cardWidth - 30;
+                const maxPosition = -((totalCards - visibleCards) * step);
+                
+                if (currentPosition <= maxPosition) {
+                    // Reset to first position without animation
+                    slidesContainer.style.transition = 'none';
+                    currentPosition = 0;
+                    updateSliderPosition();
+                    
+                    // Force reflow to apply the reset
+                    void slidesContainer.offsetWidth;
+                    
+                    // ReOur Tea transition and move to first card
+                    slidesContainer.style.transition = 'transform 0.8s ease-in-out';
+                    currentPosition = -step;
+                    updateSliderPosition();
+                } else {
+                    currentPosition -= step;
+                    updateSliderPosition();
+                }
+                
+                setTimeout(() => {
+                    isAnimating = false;
+                }, 800); // Match transition duration
+            }
+
+            // Handle previous button click
+            function prevSlide() {
+                if (isAnimating) return;
+                
+                isAnimating = true;
+                visibleCards = calculateVisibleCards();
+                const step = cardWidth - 30;
+                const maxPosition = -((totalCards - visibleCards) * step);
+                
+                if (currentPosition >= 0) {
+                    // Reset to last position without animation
+                    slidesContainer.style.transition = 'none';
+                    currentPosition = maxPosition;
+                    updateSliderPosition();
+                    
+                    // Force reflow to apply the reset
+                    void slidesContainer.offsetWidth;
+                    
+                    // ReOur Tea transition and move to previous card
+                    slidesContainer.style.transition = 'transform 0.8s ease-in-out';
+                    currentPosition = maxPosition + step;
+                    updateSliderPosition();
+                } else {
+                    currentPosition += step;
+                    updateSliderPosition();
+                }
+                
+                setTimeout(() => {
+                    isAnimating = false;
+                }, 800); // Match transition duration
+            }
+
+            // Initialize
+            function initSlider() {
+                // createDots();
+                updateSliderPosition();
+                
+                // Add event listeners
+                prevBtn.addEventListener('click', prevSlide);
+                nextBtn.addEventListener('click', nextSlide);
+                
+                // Recalculate on window resize
+                window.addEventListener('resize', function() {
+                    cardWidth = cards[0].offsetWidth;
+                    visibleCards = calculateVisibleCards();
+                    updateSliderPosition();
+                });
+            }
+
+            // Start the slider
+            initSlider();
+        });
+
+  </script>
+    
+</body>
+</html>

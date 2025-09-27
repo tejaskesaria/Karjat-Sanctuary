@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karjat Sanctuary</title>
+    <link rel="icon" href="images/favicon.jpg" type="image/png">
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"> -->
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/slider.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.4.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.3.3/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="navbar-logo">
+                <a href="/">
+                    <img src="images/new-logo.png" alt="Karjat Sanctuary Logo">
+                </a>
+            </div>
+        </nav>
+    </header>
+    <main style="display: flex; justify-content: center; align-items: center; height: 90vh;">
+      <!-- Hero Section -->
+        <div class="container ty" style="padding: 20px;">
+          <h1 class="headline text-center">Thank you for submitting the form!</h1>
+          <p class="description text-center">We will get in touch with you shortly.</p>
+        </div>
+        <!-- FontAwesome CDN for social icons (place in <head> if not already present) -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+        
+        
+        <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+          e.preventDefault();
+          alert('Thank you for contacting us!');
+          this.reset();
+        });
+        </script>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    
+</body>
+</html>
